@@ -266,6 +266,7 @@ at the call_method the append function gave us None which will be clean by the P
 | len(const)                           | x           | len(const)        | x               | len(const)    | len(const)  | x1         |
 |                                      | len(const)  |                   | len(const)      |               | x1          | x1         |
 |                                      |             |                   |                 |               | len(const)  | len(const) |
+
 soo here we can finally foudn the two condition of the while loop because the __ lt __ satnd for less than and it will try to do x1 < len(const) of the while loop 
 
 now our python code can be write like that 
@@ -291,6 +292,7 @@ def judge(syllable):
 | len(const)  | x1         | x1               |
 | x1          | x1         | len(const)       |
 | len(const)  | len(const) |                  |
+
 here x1 and len(const) become a boolean and the pop_jump_if_true will remove of the stack the boolean and it will remain only x1 and len(const) and the stack will finally be remove with the 2 next POP instructions
 
 ```
