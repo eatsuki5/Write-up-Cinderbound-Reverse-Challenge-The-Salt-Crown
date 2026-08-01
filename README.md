@@ -1,11 +1,7 @@
-# Write-up-Cinderbound-Reverse-Challenge-The-Salt-Crown
-This repo is intended for the enplanation of the Cinderbound Reverse challenge for the The Salt Crown CTF
-
-
 
 # Write-up-Cinderbound-Reverse-Challenge-The-Salt-Crown
 
-This repo is intended for the enplanation of the Cinderbound Reverse challenge for the The Salt Crown CTF
+This repo is intended for the explanation of the Cinderbound Reverse challenge for the Cyberapocalypse The Salt Crown CTF organised by HackTheBox
 
 | Field      | Details                               |
 | ---------- | ------------------------------------- |
@@ -16,7 +12,7 @@ This repo is intended for the enplanation of the Cinderbound Reverse challenge f
 | Team       | ShadowNet Community                   |
 | Final Flag | HTB{c1nd3rbound_v0w5}                 |
 
-Hello soo here is the write up of the very easy challenge of reverse category called Cinderbound . I want to apolagise for my errors in grammar because English is not my native language. This write up is written in a beginner friendly way
+Hello every reader here is the write up of the very easy challenge of reverse category called Cinderbound of the SaltCrown CTF . I want to apolagise for my errors in grammar because English is not my native language. This write up is written in a beginner friendly way
 
 ## 1 Understanding the real problem
 
