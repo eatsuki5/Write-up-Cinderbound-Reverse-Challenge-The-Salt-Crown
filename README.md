@@ -286,12 +286,12 @@ def judge(syllable):
 		x+=1
 ```
 
-| TOP_DUP_TWO | ROT_TWO    | POP_JUMP_IF_TRUE |
-| ----------- | ---------- | ---------------- |
-| x1          | len(const) | True             |
-| len(const)  | x1         | x1               |
-| x1          | x1         | len(const)       |
-| len(const)  | len(const) |                  |
+| TOP_DUP_TWO | ROT_TWO    | The Condition is True | POP_JUMP_IF_TRUE |POP_TOP,POP_TOP |
+| ----------- | ---------- | ----------------------|------------------|----------------|      
+| x1          | len(const) | True                  |x1                |                |
+| len(const)  | x1         | x1                    |len(const)        |                |
+| x1          | x1         | len(const)            |                  |                |
+| len(const)  | len(const) |                       |                  |                |
 
 here x1 and len(const) become a boolean and the pop_jump_if_true will remove of the stack the boolean and it will remain only x1 and len(const) and the stack will finally be remove with the 2 next POP instructions
 
