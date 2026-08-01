@@ -200,7 +200,7 @@ def judge(syllable):
 	length = len(syllable)
 	x = 0
 	while x # Always unclear at this stage:
-		result=(ord(syllable[x])^90)^((x * 13)&255)
+		result=(ord(syllable[x])^fast_2)^((x * 13)&255)
 	
 ```
 The next 10 will be more simple because we already saw the same instruction
@@ -234,7 +234,7 @@ def judge(syllable):
 	length = len(syllable)
 	x = 0
 	while x # Always unclear at this stage:
-		result=(ord(syllable[x])^90)^((x * 13)&255)
+		result=(ord(syllable[x])^fast_2)^((x * 13)&255)
 		fast_2 = (fast_2 + ord(syllable[x]))& 255
 ```
 That indicate that fast_2 will be changed in funtion of the number of loop and soo 90 will change at every itiration.
@@ -282,7 +282,7 @@ def judge(syllable):
 	length = len(syllable)
 	x = 0
 	while x < len(const)
-		result=(ord(syllable[x])^90)^((x * 13)&255)
+		result=(ord(syllable[x])^fast_2)^((x * 13)&255)
 		fast_2 = (fast_2 + ord(syllable[x]))& 255
 		# Here the fast_3 and fast_5
 		fast_3.append(result)
@@ -318,13 +318,13 @@ def judge(syllable):
 	length = len(syllable)
 	x = 0
 	while x < len(const)
-		result=(ord(syllable[x])^90)^((x * 13)&255)
+		result=(ord(syllable[x])^fast_2)^((x * 13)&255)
 		fast_2 = (fast_2 + ord(syllable[x]))& 255
 		# Here the fast_3 and fast_5
 		fast_3.append(result)
 		x+=1
 		
-		return fast_3 == list(fast_1)
+	return fast_3 == list(fast_1)
 ```
 and we finally end the translation. But how did we can try to find the flag ? Even we can't find the lfag now it will be more simple now because now we understand the code using chr() function the opposite of ord() wich will transform decimal in ASCII char
 
@@ -354,7 +354,7 @@ def decryption():
 	return "".join(flag)
 print(decryption())
 ```
-And we finally obtain the flag {c1nd3rbound_v0w5} , and i want just want to add something by adding the evolution of the decimal value who end up into ASCII
+And we finally obtain the flag **HTB{c1nd3rbound_v0w5}** , and i want just want to add something by adding the evolution of the decimal value who end up into ASCII
 
 first we will try with the result1
 ```python
